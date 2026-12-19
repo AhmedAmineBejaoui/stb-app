@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# stb-app
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the stb-app source code and existing documentation. · C#
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von stb-app entdecken. · C#
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de stb-app. · C#
+
+</details>
+
+---
+
 # STB App — Angular & .NET Full-Stack Project
 
 A web application repository combining an **Angular 16 frontend** with a **.NET backend** and SQL database scripts. It demonstrates cross-stack application organization and API-oriented development.
